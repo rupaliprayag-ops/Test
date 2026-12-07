@@ -1,25 +1,30 @@
-name = input("Enter your name: ")
+#name = input("Enter your name: ")
 
-age = input("Enter your age: ")
+#age = input("Enter your age: ")
 
-print("Name:", name)
+#print("Name:", name)
 
-print("Age:", age)
+#print("Age:", age)
 
  
 
 #number ​
 
-age = int(input("Enter your age: "))
+#age = int(input("Enter your age: "))
 
-print(age)
+#print(age)
 
- 
+#a="Rupali"
+#print(type(a))
 
- 
+a=[1,2,3,4,5]
+print(3 in a)
+
+c='''Hello World'''
+print (type (c))
 
 #float​
 
-Salary = float(input("Enter your salary: "))
+#Salary = float(input("Enter your salary: "))
 
-print(Salary)
+#print(Salary)
